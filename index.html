@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atacan Aydın, full-stack geliştirici</title>
+<meta name="description" content="Atacan Aydın, Diyarbakır'da yaşayan full-stack geliştirici. PHP, Python ve MySQL ile web siteleri ve uygulamalar.">
+<meta property="og:title" content="Atacan Aydın, full-stack geliştirici">
+<meta property="og:description" content="PHP, Python ve MySQL ile web siteleri ve uygulamalar.">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust ic">
+  <a class="ad" href="#bas">Atacan Aydın</a>
+  <nav aria-label="Sayfa bölümleri"><a href="#projeler">Projeler</a><a href="#hakkimda">Hakkımda</a><a href="#iletisim">İletişim</a></nav>
+</header>
+
+<main id="bas">
+<section class="giris">
+  <div class="ic">
+    <h1>Web siteleri ve uygulamalar geliştiriyorum.</h1>
+    <div class="giris-alt">
+      <p>Ben Atacan, Diyarbakır’da yaşayan full-stack geliştiriciyim. Veritabanından arayüze kadar PHP, Python ve MySQL ile çalışıyorum.</p>
+      <div class="satir"><a class="dugme dolu" href="#projeler">Projelerime bak</a><a class="dugme bos" href="https://github.com/Atacanow">GitHub profilim</a></div>
+    </div>
+  </div>
+  <div class="vitrin">
+    <div class="ic">
+      <img class="p1" src="img/atafit-form.webp" width="1400" height="897" alt="AtaFit’te bench press hareketinin üç boyutlu canlandırması">
+      <img class="p2" src="img/atabook-ana.webp" width="1300" height="903" alt="AtaBook kütüphane sisteminin ana sayfası">
+      <img class="p3" src="img/atafit-telefon.webp" width="480" height="960" alt="AtaFit raporunun telefondaki görünümü">
+    </div>
+  </div>
+</section>
+
+<div id="projeler" class="ic projeler">
+  <article class="proje">
+    <div class="yazi">
+      <h2>AtaFit</h2>
+      <p class="oz">Kanıta dayalı antrenman asistanı</p>
+      <p>Yedi kısa adımda bilgilerini alır, antrenman seviyeni tahmin eder ve sana göre bir program kurar. Setlerini kaydettikçe bir sonraki seansın ağırlığını önerir.</p>
+      <dl>
+        <div><dt>Model</dt><dd>Lojistik regresyon, 973 kişilik açık veri seti, testte macro F1 0,79</dd></div>
+        <div><dt>İçerik</dt><dd>58 hakemli kaynak, 36 hareketin 3B canlandırması</dd></div>
+        <div><dt>Teknoloji</dt><dd>Python, scikit-learn, JavaScript</dd></div>
+      </dl>
+      <div class="satir"><a class="dugme dolu" href="https://atacanow.github.io/AtaFit/">Siteyi aç</a><a class="dugme bos" href="https://github.com/Atacanow/AtaFit">Kaynak kodu</a></div>
+    </div>
+    <a class="gorsel" href="https://atacanow.github.io/AtaFit/"><img src="img/atafit-ana.webp" width="1400" height="897" alt="AtaFit ana sayfası: Barı yükle, planını kaldır" loading="lazy"></a>
+  </article>
+
+  <article class="proje ters">
+    <div class="yazi">
+      <h2>AtaBook</h2>
+      <p class="oz">Okul kütüphaneleri için yönetim sistemi</p>
+      <p>Hangi kitap kimde, hangisinin teslim günü geçmiş, ne kadar ceza birikmiş: hepsi tek yerde. Kitap üç adımda verilir, tek tıkla geri alınır.</p>
+      <dl>
+        <div><dt>Yetki</dt><dd>Yönetici ve kullanıcı rolleri, işlem günlüğü</dd></div>
+        <div><dt>Güvenlik</dt><dd>PDO hazır sorgular, CSRF koruması, şifre özetleme</dd></div>
+        <div><dt>Teknoloji</dt><dd>Framework’süz PHP 8, MySQL. İnternetsiz de çalışır</dd></div>
+      </dl>
+      <div class="satir"><a class="dugme dolu" href="https://atacanow.github.io/atabook/">Demoyu dene</a><a class="dugme bos" href="https://github.com/Atacanow/atabook">Kaynak kodu</a></div>
+    </div>
+    <a class="gorsel" href="https://atacanow.github.io/atabook/"><img src="img/atabook-kitaplar.webp" width="1300" height="903" alt="AtaBook kitap listesi, arama ve süzgeçler" loading="lazy"></a>
+  </article>
+</div>
+
+<section class="tahmin">
+  <div class="ic">
+    <div class="yazi">
+      <h2>Öğrenci başarı tahmini</h2>
+      <p>Bir öğrencinin sınıfı geçme ihtimalini hesaplayan lojistik regresyon modeli. Değerleri değiştir, sonuç bu sayfada hesaplansın.</p>
+      <p class="not">Model 40 öğrencilik küçük bir veri setiyle hazırlandı. Gösterim içindir, gerçek bir değerlendirme yerine geçmez.</p>
+      <a class="dugme bos" href="https://github.com/Atacanow/ogrenci-basari-tahmini">Kaynak kodu</a>
+    </div>
+    <form id="model">
+      <label for="vize">Vize notu <output for="vize"></output></label><input type="range" id="vize" min="25" max="92" value="60">
+      <label for="saat">Haftalık çalışma <output for="saat"></output></label><input type="range" id="saat" min="1" max="16" value="8">
+      <label for="devamsizlik">Devamsızlık <output for="devamsizlik"></output></label><input type="range" id="devamsizlik" min="0" max="13" value="4">
+      <label for="ortalama">Önceki ortalama <output for="ortalama"></output></label><input type="range" id="ortalama" min="1.4" max="3.8" step="0.1" value="2.4">
+      <div class="sonuc" aria-live="polite"><strong id="yuzde">%77</strong><span>geçme ihtimali</span><i><b id="cubuk"></b></i></div>
+    </form>
+  </div>
+</section>
+
+<section class="ben ic" id="hakkimda">
+  <h2>Hakkımda</h2>
+  <div>
+    <p class="buyuk">Dicle Üniversitesi’nde Bilgisayar Programcılığı okuyorum. Yazılımın yanında donanımdan da anlarım: hem lisede hem üniversitede bilişim firmalarında çalıştım.</p>
+    <h3>İş ve eğitim</h3>
+    <ul>
+      <li><b>Dicle Üniversitesi</b><span>Bilgisayar Programcılığı, 2. sınıf</span></li>
+      <li><b>Winplus Bilişim Danışmanlık</b><span>Donanım ve bilişim danışmanlığı, üniversite döneminde</span></li>
+      <li><b>Yeni Nesil Bilişim</b><span>Lise döneminde</span></li>
+      <li><b>Türk Telekom Mesleki ve Teknik Anadolu Lisesi</b><span>Bilgisayar bölümü</span></li>
+    </ul>
+    <h3>Topluluk ve etkinlikler</h3>
+    <ul>
+      <li><b>Happy Hacking Space</b><span>Aktif üye ve gönüllü</span></li>
+      <li><b>NASA Space Apps Challenge</b><span>Mentor, 2026</span></li>
+      <li><b>TRT GAP</b><span>Yazılım ve spor teknolojileri üzerine konuk, 2026</span></li>
+      <li><b>KOSGEB</b><span>Geleneksel Girişimcilik Eğitimi, 2026</span></li>
+    </ul>
+    <h3>Kullandıklarım</h3>
+    <p>PHP, Python, MySQL, HTML, CSS ve Delphi.</p>
+    <h3>Ekran dışında</h3>
+    <p>Lisanslı boksörüm, izcilik ve doğa sporlarıyla ilgilenirim.</p>
+  </div>
+</section>
+</main>
+
+<footer id="iletisim">
+  <div class="ic">
+    <h2>Yeni bir site mi lazım, yoksa eldeki mi düzelecek?</h2>
+    <div class="satir">
+      <a class="dugme beyaz" href="mailto:atacanreis2132@gmail.com">atacanreis2132@gmail.com</a>
+      <a class="dugme bos" href="https://github.com/Atacanow">GitHub</a>
+    </div>
+    <p>Atacan Aydın, Diyarbakır</p>
+  </div>
+</footer>
+<script src="betik.js"></script>
+</body>
+</html>
